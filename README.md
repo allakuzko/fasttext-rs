@@ -90,7 +90,7 @@ dist = ft.euclidean_distance([0.0, 0.0], [3.0, 4.0])
 ```python
 import fasttext_rs as ft
 
-# Твої embeddings з будь-якої моделі
+
 docs = [
     [0.1, 0.9, 0.3],
     [0.8, 0.2, 0.1],
