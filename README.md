@@ -97,10 +97,8 @@ docs = [
     [0.1, 0.8, 0.4],
 ]
 
-# Нормалізуємо всі вектори паралельно
 normalized = ft.batch_normalize(docs)
 
-# Шукаємо найближчі до запиту
 query = ft.normalize([0.1, 0.85, 0.35])
 results = ft.top_k_similar(query, normalized, k=2)
 
